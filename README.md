@@ -18,7 +18,7 @@ To get started with this project, follow these steps:
 
 Clone the repository:
 
-git clone https://github.com/nightcrawler0112/Playkart_MicroFrontEnds.git
+git clone https://github.com/Aman9798/Micro-frontend-ecom.git
 
 Install dependencies:
 

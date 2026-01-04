@@ -102,7 +102,7 @@ const CartItem = ({ item, onRemove, onUpdate, showButtons = true }) => {
       <div className="d-flex flex-row gap-4 align-items-center bg-light">
         <div className="w-25">
           <img
-            src={item?.imageUrl || prodImg}
+            src={item?.imageUrl || item?.imageURL || prodImg}
             alt={item.productName}
             className="cart-item-image  p-2"
             style={{ width: "100%", height: "100%" }}

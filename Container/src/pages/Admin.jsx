@@ -70,7 +70,7 @@ const Admin = () => {
   const fetchOrders = async () => {
     try {
       const token = localStorage.getItem("token");
-      const response = await axios.get("http://localhost:8082/order/", {
+      const response = await axios.get("http://localhost:8082/order/all", {
         headers: { Authorization: `Bearer ${token}` },
       });
       setOrders(response.data);
